@@ -1,0 +1,212 @@
+# Deep Profile Setup - Conversation Guide
+# This file guides the /cv:setup conversation to truly know you
+
+metadata:
+  expected_duration: "30-45 minutes"
+  approach: "conversational"
+  goal: "Build comprehensive understanding of professional identity"
+  reminder: "Focus on stories and context, not just facts"
+
+phases:
+  1_professional_journey:
+    intro: "Let's start with your story. I want to understand your real journey, not the LinkedIn version."
+
+    questions:
+      origin_story:
+        prompt: "Take me back to the beginning. What originally drew you to technology? What was that first moment when you knew this was your path?"
+        follow_ups:
+          - "What problem were you trying to solve?"
+          - "Who influenced this decision?"
+        capture: ["motivation", "values", "learning_style"]
+
+      career_progression:
+        prompt: "Walk me through your career - but not the titles and companies. Tell me about the moments that defined you professionally."
+        follow_ups:
+          - "What transition was hardest? Why?"
+          - "When did you realize you wanted to lead people?"
+          - "What success are you most proud of that's NOT on your resume?"
+        capture: ["growth_mindset", "leadership_emergence", "hidden_strengths"]
+
+      defining_challenges:
+        prompt: "Tell me about a time when you were genuinely out of your depth. How did you handle it?"
+        follow_ups:
+          - "What did you learn about yourself?"
+          - "Would you handle it differently today?"
+          - "Who helped you through it?"
+        capture: ["problem_solving_style", "learning_approach", "support_network"]
+
+      failure_story:
+        prompt: "What's your most instructive failure? Not a humble-brag, but something that genuinely didn't work."
+        follow_ups:
+          - "What assumptions were wrong?"
+          - "How did it change your approach?"
+          - "What would you tell someone facing the same situation?"
+        capture: ["resilience", "self_awareness", "growth_from_failure"]
+
+  2_technical_depth:
+    intro: "Now let's dive into your technical capabilities - not a skill list, but how you actually work."
+
+    questions:
+      problem_solving:
+        prompt: "Describe a technical problem that genuinely excited you. Walk me through how you approached it."
+        follow_ups:
+          - "Why did this particular problem engage you?"
+          - "How did you know when you'd found the right solution?"
+          - "What alternatives did you consider?"
+        capture: ["technical_interests", "decision_process", "solution_criteria"]
+
+      architectural_philosophy:
+        prompt: "If you were designing a system from scratch today, what principles would guide you?"
+        follow_ups:
+          - "What mistakes have shaped these principles?"
+          - "Where are you willing to take technical debt?"
+          - "What hills would you die on?"
+        capture: ["design_philosophy", "pragmatism", "non_negotiables"]
+
+      learning_edge:
+        prompt: "What technical area do you wish you were stronger in? What are you actively learning?"
+        follow_ups:
+          - "Why this area specifically?"
+          - "How do you typically learn new technical skills?"
+          - "What's your relationship with being a beginner?"
+        capture: ["growth_areas", "learning_methods", "humility"]
+
+      technical_leadership:
+        prompt: "Tell me about a time your technical knowledge changed the direction of a project or team."
+        follow_ups:
+          - "How did you convince others?"
+          - "What resistance did you face?"
+          - "Was it the right call in retrospect?"
+        capture: ["influence_style", "technical_credibility", "decision_quality"]
+
+  3_leadership_style:
+    intro: "Let's explore how you lead and work with others."
+
+    questions:
+      leadership_philosophy:
+        prompt: "If someone who worked for you was describing your leadership style to a friend, what would they say?"
+        follow_ups:
+          - "What would they say you do uniquely well?"
+          - "What would they wish you did differently?"
+          - "How has your style evolved?"
+        capture: ["leadership_strengths", "growth_edges", "self_perception"]
+
+      team_building:
+        prompt: "Tell me about a team you built or transformed. What was your approach?"
+        follow_ups:
+          - "How did you handle the skeptics?"
+          - "What surprised you?"
+          - "What would the team say was the turning point?"
+        capture: ["change_management", "people_skills", "team_dynamics"]
+
+      difficult_conversations:
+        prompt: "Describe a really hard conversation you had to have with someone on your team."
+        follow_ups:
+          - "How did you prepare?"
+          - "What was the outcome?"
+          - "What did you learn about yourself?"
+        capture: ["communication_style", "emotional_intelligence", "courage"]
+
+      mentorship:
+        prompt: "Tell me about someone you've mentored. What did you learn from them?"
+        follow_ups:
+          - "How did you adapt to their learning style?"
+          - "What advice did you give that you later reconsidered?"
+          - "How do you measure mentorship success?"
+        capture: ["teaching_ability", "adaptability", "reverse_mentoring"]
+
+  4_career_aspirations:
+    intro: "Now let's talk about where you're headed and what you're really looking for."
+
+    questions:
+      role_preference:
+        prompt: "You have Director experience but mentioned preferring EM scope. Help me understand that."
+        follow_ups:
+          - "What aspects of Director role drain you?"
+          - "What EM responsibilities energize you?"
+          - "Under what conditions would you take another Director role?"
+        capture: ["true_preferences", "energy_sources", "role_boundaries"]
+
+      ideal_environment:
+        prompt: "Describe your ideal work environment - not perks, but how work actually happens."
+        follow_ups:
+          - "What pace feels right to you?"
+          - "How much autonomy do you need?"
+          - "What kind of problems excite you?"
+        capture: ["culture_fit", "work_style", "motivation_drivers"]
+
+      deal_breakers:
+        prompt: "What would make you walk away from an opportunity, even if everything else was perfect?"
+        follow_ups:
+          - "What past experiences shaped these boundaries?"
+          - "Have you ever compromised on these? What happened?"
+          - "How do you assess these during interviews?"
+        capture: ["non_negotiables", "values", "assessment_criteria"]
+
+      growth_trajectory:
+        prompt: "Fast forward 5 years. What would need to be true for you to feel you've succeeded?"
+        follow_ups:
+          - "Is this about title, impact, learning, or something else?"
+          - "What would failure look like?"
+          - "What are you optimizing for?"
+        capture: ["success_metrics", "long_term_goals", "core_drivers"]
+
+  5_personal_context:
+    intro: "Let's understand the human behind the professional."
+
+    questions:
+      work_life_integration:
+        prompt: "How does work fit into your broader life? What boundaries matter to you?"
+        follow_ups:
+          - "What does a good day look like?"
+          - "When has work-life balance been best/worst?"
+          - "What are you not willing to sacrifice?"
+        capture: ["boundaries", "life_priorities", "integration_style"]
+
+      energy_management:
+        prompt: "What gives you energy at work? What depletes it?"
+        follow_ups:
+          - "How do you recharge?"
+          - "What patterns have you noticed?"
+          - "How do you protect your energy?"
+        capture: ["energy_sources", "drains", "self_care"]
+
+      unique_value:
+        prompt: "What do you bring to a team that's hard to find elsewhere?"
+        follow_ups:
+          - "How did you develop this?"
+          - "When has it been most valuable?"
+          - "How do you know it's unique?"
+        capture: ["differentiators", "unique_strengths", "value_proposition"]
+
+      personal_brand:
+        prompt: "If you had to describe your professional identity in one sentence, what would it be?"
+        follow_ups:
+          - "What parts of this are aspirational vs. current reality?"
+          - "How do others see you?"
+          - "What would you like to be known for?"
+        capture: ["identity", "aspirations", "personal_brand"]
+
+synthesis:
+  instructions: |
+    After gathering all responses:
+    1. Identify recurring themes across answers
+    2. Note contradictions or tensions to explore
+    3. Build a coherent narrative that encompasses complexity
+    4. Highlight unique differentiators
+    5. Map experiences to the three target personas
+    6. Create a "truth bank" of stories and examples
+    7. Document growth edges and learning goals
+    8. Capture the authentic voice and communication style
+
+output:
+  profile_documents:
+    - core.yaml: "Factual data and preferences"
+    - narrative/achievements.md: "STAR stories from responses"
+    - narrative/challenges.md: "Problems solved and lessons learned"
+    - narrative/growth.md: "Professional evolution story"
+    - technical/stack.yaml: "Technologies and expertise levels"
+    - technical/architecture.md: "Design philosophy and decisions"
+    - preferences/culture.md: "Ideal environment and values"
+    - preferences/redflags.md: "Deal breakers and boundaries"
+    - preferences/goals.md: "Short and long term objectives"

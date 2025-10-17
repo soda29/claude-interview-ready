@@ -1,0 +1,83 @@
+# core.yaml - Immutable Professional Facts
+#
+# This file contains verifiable facts about your professional history.
+# These should NEVER change between CV versions - they're your ground truth.
+#
+# Rules:
+# 1. All dates must be accurate (will be checked against LinkedIn)
+# 2. Titles must match actual employment records
+# 3. Companies must be real (no "Independent Consulting" unless true)
+# 4. Locations should be where you actually worked
+#
+# Format dates as: YYYY-MM (e.g., 2020-01) or "present" for current role
+
+personal:
+  name: "Jane Doe"
+  email: "jane.doe@email.com"
+  location: "San Francisco, CA, USA"
+  linkedin: "linkedin.com/in/janedoe"
+  github: "github.com/janedoe"
+  website: "janedoe.dev"  # Optional
+
+experience:
+  - company: "TechCorp Inc."
+    title: "Engineering Manager"
+    location: "San Francisco, CA"
+    start_date: "2021-06"
+    end_date: "present"
+    employment_type: "Full-time"
+
+  - company: "GrowthStartup"
+    title: "Senior Software Engineer"
+    location: "Remote"
+    start_date: "2019-03"
+    end_date: "2021-05"
+    employment_type: "Full-time"
+
+  - company: "Enterprise Solutions LLC"
+    title: "Software Engineer"
+    location: "New York, NY"
+    start_date: "2017-01"
+    end_date: "2019-02"
+    employment_type: "Full-time"
+
+  - company: "StartupXYZ"
+    title: "Junior Developer"
+    location: "Austin, TX"
+    start_date: "2015-06"
+    end_date: "2016-12"
+    employment_type: "Full-time"
+
+education:
+  - institution: "State University"
+    degree: "BS Computer Science"
+    location: "Austin, TX"
+    graduation_date: "2015"
+
+  # - institution: "Online University"  # Optional: add if relevant
+  #   degree: "MS Data Science"
+  #   location: "Online"
+  #   graduation_date: "2020"
+
+certifications:  # Optional section
+  - name: "AWS Solutions Architect Associate"
+    issuer: "Amazon Web Services"
+    date: "2022-03"
+    expiry: "2025-03"  # Optional
+
+  # - name: "Certified Kubernetes Administrator"
+  #   issuer: "CNCF"
+  #   date: "2021-11"
+
+languages:  # Optional section
+  - language: "English"
+    proficiency: "Native"
+
+  - language: "Spanish"
+    proficiency: "Professional working proficiency"
+
+# Notes:
+# - Use "present" for current roles, not empty string
+# - If gaps exist, that's fine - explain in master-profile.md
+# - No need to include every internship or school project
+# - Focus on relevant professional experience

@@ -1,0 +1,153 @@
+# Professional Profile - Jane Doe
+
+**Purpose**: This is YOUR complete professional narrative. Write authentically in first person. This is private—for you and Claude to understand who you really are, not for recruiters.
+
+---
+
+## Identity
+
+I'm an engineering leader who believes that great teams are built on psychological safety and technical excellence in equal measure. I've spent the past 8 years moving from hands-on development to leading teams, and I've learned that the best technical decisions come from empowering people to contribute their best work.
+
+## Professional Summary
+
+### Current Focus
+
+I'm currently an Engineering Manager at TechCorp Inc., leading a team of 12 engineers building real-time data processing systems. My days split between technical architecture decisions (30%), people leadership (40%), and cross-functional collaboration (30%). I love this balance—I'm technical enough to understand the hard problems, but my real passion is unlocking team potential.
+
+### Leadership Philosophy
+
+I became a manager "by accident" at age 26 when my tech lead left and I was the only one willing to step up. I made every mistake possible: micromanaging, avoiding conflict, trying to be everyone's friend. But through that pain, I discovered a core principle: **leadership isn't about knowing everything—it's about creating an environment where others feel safe contributing their best ideas**.
+
+This shows up in how I run teams:
+- Weekly 1:1s focused on growth, not status updates
+- Blameless postmortems that dig into systems, not people
+- Public praise, private feedback
+- "Strong opinions, weakly held" culture where anyone can challenge decisions with evidence
+
+### Technical Foundation
+
+I started as a Python backend engineer and spent 4 years deep in distributed systems, databases, and API design. I can still code (and do, occasionally), but my superpower is translating between technical teams and business stakeholders. I know enough to ask the right questions, spot architectural risks, and unblock teams when they're stuck on the hard problems.
+
+**Core technical areas**:
+- Backend systems (Python, Go, Node.js)
+- Distributed architecture (microservices, event-driven systems)
+- Data engineering (Kafka, Postgres, Redis)
+- DevOps/Infrastructure (Docker, Kubernetes, AWS)
+- API design (REST, GraphQL, gRPC)
+
+I'm not a specialist in any one area anymore, but I'm a strong generalist who can jump into any backend codebase and contribute within a week.
+
+## Career Arc
+
+### How I Got Here
+
+I fell into programming through an odd path: I was a journalism major who learned Python to scrape data for investigative stories. Realized I loved building more than writing, taught myself web development through free online courses, and landed my first dev job at a startup in Austin.
+
+**2015-2016: Junior Developer at StartupXYZ**
+Learned the fundamentals: Git, testing, code review, production incidents at 2am. Built features fast, broke things often, learned from every mistake. This was my crash course in professional software engineering.
+
+**2017-2019: Software Engineer at Enterprise Solutions**
+Moved to a larger company to learn "how the pros do it." Worked on a legacy Java monolith serving 5M users. Learned patience, how to work with legacy code, and the value of incremental improvement over big rewrites. Also learned I prefer smaller, faster-moving teams.
+
+**2019-2021: Senior Software Engineer at GrowthStartup**
+Back to startups, but with more experience. Led technical projects, mentored 2 junior engineers, and discovered I loved the leadership aspects more than I expected. This is where I started transitioning from IC to leadership.
+
+**2021-Present: Engineering Manager at TechCorp**
+Took my first formal management role. Grew team from 5 to 12 engineers. Led migration from monolith to microservices. Lost sleep over people problems and technical debt. Learned more in 2 years than the previous 6 combined.
+
+### Key Turning Points
+
+**1. First production outage I caused (2016)**
+Pushed a database migration without testing on staging. Took down the site for 3 hours. Learned: measure twice, cut once. Also learned that good teams support you through mistakes, not punish you.
+
+**2. Deciding to become a manager (2021)**
+I was offered a Staff Engineer track or EM track. Chose EM because I realized I got more energy from helping others succeed than from solving hard technical problems myself. Not everyone makes this choice—I respect both paths—but this was right for me.
+
+**3. Microservices migration (2022)**
+Most challenging technical project of my career. Taught me that technical excellence alone doesn't make projects succeed—you need stakeholder buy-in, clear communication, and team buy-in. Also taught me to break big things into small deliverables.
+
+## What I'm Looking For
+
+### Next Role Criteria
+
+**Must-haves**:
+- Engineering Manager role (not Director yet—I want deeper EM experience)
+- Team size: 8-15 engineers (sweet spot for impact without pure org management)
+- Backend/infrastructure focus (my technical strengths)
+- Psychological safety culture (I can't thrive in fear-based environments)
+- Transparent communication (I need context to do my best work)
+
+**Nice-to-haves**:
+- Product engineering (vs. platform engineering)
+- Growth-stage company (Series B-D, 50-500 people)
+- Remote-first or SF Bay Area
+- Mission-driven (I want to work on something that matters)
+
+**Deal-breakers**:
+- Toxic culture (life's too short)
+- Pure maintenance mode (I need growth challenges)
+- Micromanagement from above (can't do my best work without autonomy)
+- Companies that view engineers as "resources" not people
+
+### Career Goals (3-5 years)
+
+**Near-term (1-2 years)**:
+- Become a senior EM, confidently leading teams of 15-20
+- Develop stronger product sense (understand customer needs, not just technical excellence)
+- Mentor other first-time managers
+- Build reputation as "the EM who builds high-performing teams"
+
+**Mid-term (3-5 years)**:
+- Open to Director role, but only if it's multi-team technical leadership, not pure org management
+- Or: Stay as senior EM if I find the perfect team/mission
+- Possibly: Staff Engineer if I decide to return to IC track (keeping options open)
+
+**What I won't compromise on**: I want to stay close to the technical work and the people. If a role pulls me too far into pure management, I'll self-select out.
+
+## Strengths & Weaknesses
+
+### What I'm Great At
+- Building psychological safety on teams (engineers tell me they feel safe to take risks and ask questions)
+- Technical architecture decisions (I can see the big picture and make pragmatic trade-offs)
+- Cross-functional communication (I translate between engineers, PMs, and execs)
+- Hiring and onboarding (I've built a strong team through careful hiring and excellent onboarding)
+- Crisis management (I stay calm when things are on fire)
+
+### What I'm Still Learning
+- Delivering hard feedback (I tend to soften bad news too much)
+- Political navigation (I'm more direct than some corporate environments appreciate)
+- Saying no (I tend to overcommit and burn out)
+- Strategic planning (I'm tactical and reactive, working on being more proactive)
+- Work-life balance (I care too much and work too many hours)
+
+### What Drains My Energy
+- Office politics and territorial behavior
+- Meetings that could have been emails
+- Bureaucracy without clear purpose
+- Lack of autonomy or trust from leadership
+- "Just make it work" without discussing technical debt
+
+## Personal Notes
+
+### Interview Weaknesses to Address Honestly
+
+If asked about weaknesses or failures:
+- **Micromanagement early in my career**: I learned by overcorrecting, then found balance
+- **Overcommitment**: I've burned out twice by saying yes to everything. Now learning boundaries.
+- **Direct communication style**: In some cultures this works great, in others I'm "too blunt"
+
+I'm working on all of these, but I won't pretend they don't exist.
+
+### My "Superpower"
+
+If I had to pick one thing I do better than most EMs: I transform anxiety into confidence. I create environments where people feel safe taking risks, making mistakes, and asking "stupid" questions. This unlocks so much latent potential in teams—people do their best work when they're not operating from fear.
+
+### Why This Matters
+
+This profile isn't what goes on my CV. But it's the truth that helps Claude generate authentic CVs that sound like me. The more honest I am here, the better the system works.
+
+---
+
+**Last Updated**: 2025-01-29
+
+**Next Review**: After every 5-10 applications, revisit this to see if anything's changed

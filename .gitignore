@@ -1,0 +1,45 @@
+# User-specific profile data (don't commit personal info when using this repo)
+profile/core.yaml
+profile/master-profile.md
+profile/narrative/*.md
+profile/technical/
+profile/preferences/
+!profile/*.example
+!profile/**/*.example
+
+# User applications (personal job tracking data)
+applications/*/
+!applications/README.md
+!applications/EXAMPLE-*/
+
+# Compiled CVs and build artifacts
+*.pdf
+*.aux
+*.log
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE/Editor specific
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Archive files (user backups)
+*.tar.gz
+*.zip
+backups/
+archive/
